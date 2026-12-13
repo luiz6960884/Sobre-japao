@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Japão</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #eee;
+        }
+
+        header {
+            background-color: red;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav {
+            background-color: black;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            margin: 10px;
+        }
+
+        .conteudo {
+            background-color: white;
+            padding: 15px;
+            margin: 15px;
+        }
+
+        h2 {
+            color: red;
+        }
+
+        img {
+            width: 250px;
+            height: 160px;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+
+        td, th {
+            border: 1px solid black;
+            padding: 10px;
+        }
+
+        footer {
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Conhecendo o Japão</h1>
+        <p>Um pouco sobre o país</p>
+    </header>
+
+    <nav>
+        <a href="#historia">História</a>
+        <a href="#cultura">Cultura</a>
+        <a href="#comida">Comida</a>
+        <a href="#turismo">Turismo</a>
+    </nav>
+
+    <div class="conteudo">
+        <h2>Sobre o Japão</h2>
+
+        <p>
+            O Japão é um país localizado na Ásia.
+            Sua capital é Tóquio. É conhecido por sua
+            tecnologia, cultura e tradições.
+        </p>
+
+        <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e" alt="Japão">
+    </div>
+
+    <div class="conteudo" id="historia">
+        <h2>História</h2>
+
+        <p>
+            O Japão possui uma história muito antiga.
+            Os samurais fizeram parte de sua história.
+            Depois da Segunda Guerra Mundial, o país
+            passou por várias mudanças.
+        </p>
+    </div>
+
+    <div class="conteudo" id="cultura">
+        <h2>Cultura e tradições</h2>
+
+        <p>Algumas tradições japonesas são:</p>
+
+        <ul>
+            <li>Uso de quimonos.</li>
+            <li>Origami.</li>
+            <li>Artes marciais.</li>
+            <li>Festivais tradicionais.</li>
+        </ul>
+
+        <img src="https://images.unsplash.com/photo-1478436127897-769e1b3f0f36" alt="Templo japonês">
+    </div>
+
+    <div class="conteudo" id="comida">
+        <h2>Comidas típicas</h2>
+
+        <p>Algumas comidas conhecidas do Japão:</p>
+
+        <ul>
+            <li>Sushi.</li>
+            <li>Temaki.</li>
+            <li>Ramen.</li>
+            <li>Tempurá.</li>
+        </ul>
+    </div>
+
+    <div class="conteudo" id="turismo">
+        <h2>Pontos turísticos</h2>
+
+        <ul>
+            <li>Monte Fuji.</li>
+            <li>Templo Senso-ji.</li>
+            <li>Castelo de Osaka.</li>
+            <li>Cidade de Kyoto.</li>
+        </ul>
+
+        <img src="https://images.unsplash.com/photo-1490806843957-31f4c9a91c65" alt="Monte Fuji">
+    </div>
+
+    <div class="conteudo">
+        <h2>Informações do país</h2>
+
+        <table>
+            <tr>
+                <th>Informação</th>
+                <th>Resposta</th>
+            </tr>
+
+            <tr>
+                <td>Capital</td>
+                <td>Tóquio</td>
+            </tr>
+
+            <tr>
+                <td>Idioma</td>
+                <td>Japonês</td>
+            </tr>
+
+            <tr>
+                <td>Moeda</td>
+                <td>Iene</td>
+            </tr>
+
+            <tr>
+                <td>Continente</td>
+                <td>Ásia</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="conteudo">
+        <h2>Saiba mais</h2>
+
+        <a href="https://www.japan.travel/pt/br/" target="_blank">
+            Site de turismo do Japão
+        </a>
+    </div>
+
+    <div class="conteudo">
+        <h2>Deixe sua opinião</h2>
+
+        <form id="formulario">
+            Nome:
+            <input type="text" id="nome">
+
+            <br><br>
+
+            Opinião:
+            <br>
+            <textarea id="opiniao"></textarea>
+
+            <br><br>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </div>
+
+    <footer>
+        <p>Trabalho de Desenvolvimento Web - 2026</p>
+    </footer>
+
+    <script>
+        document.getElementById("formulario").addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            var nome = document.getElementById("nome").value;
+            var opiniao = document.getElementById("opiniao").value;
+
+            if (nome == "" || opiniao == "") {
+                alert("Preencha todos os campos!");
+            } else {
+                alert("Obrigado pela sua opinião, " + nome);
+            }
+
+        });
+    </script>
+
+</body>
+</html>
